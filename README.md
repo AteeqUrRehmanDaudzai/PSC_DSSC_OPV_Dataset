@@ -124,8 +124,8 @@ print("R2:", r2_score(y_test, predictions))
 
 ```text
 .
-├── README.md
-└── Simulated_PV_Materials_Data.csv
+|-- README.md
+`-- Simulated_PV_Materials_Data.csv
 ```
 
 ## Data Notes
@@ -134,9 +134,19 @@ print("R2:", r2_score(y_test, predictions))
 - Check for assumptions around units, simulation method, and intended scope before using the data in research claims.
 - When reporting results, clearly state that the data is simulated.
 
+## Data Availability
+
+This repository provides a compact public version of the dataset. A larger dataset may be made available by contacting the corresponding author of the related paper. Access to the larger dataset is intended for eligible researchers and may be subject to review or additional conditions.
+
 ## Citation
 
-If you use this dataset, please cite this repository:
+If you use this dataset, please cite the related paper:
+
+```text
+Rehman, A., Corasaniti, S., Petracci, I. et al. Numerical and Machine Learning Methods to Predict the Thermal Behaviour of New Photovoltaic Cells in Order to Increase Their Efficiency. International Journal of Thermophysics 47, 66 (2026). https://doi.org/10.1007/s10765-026-03744-4
+```
+
+You may also cite this repository when referring specifically to the public dataset file:
 
 ```text
 Ateeq Ur Rehman Daudzai. PSC_DSSC_OPV_Dataset. GitHub repository.
